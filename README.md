@@ -40,7 +40,7 @@ Thread-Database/
 │   └── Pemain.java         # Model data
 ├── lib/
 │   └── mysql-connector-j-x.x.x.jar
-├── screenshots/
+├── Screenshots/
 ├── db_barcelona.sql        # Script pembuatan database
 └── README.md
 ```
