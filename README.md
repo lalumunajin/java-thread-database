@@ -23,10 +23,10 @@ Dibuat sebagai latihan materi **Thread dan Database pada Java** (3B - Java Codin
 ## Screenshot
 
 ### Saat proses menyimpan (tombol disable + label "Saving...")
-![saving](screenshots/saving.png)
+![saving](Screenshots/saving.png)
 
 ### Tampilan data pemain
-![hasil](screenshots/hasil.png)
+![hasil](Screenshots/hasil.png)
 
 ---
 
